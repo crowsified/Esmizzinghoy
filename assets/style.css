@@ -1,4 +1,3 @@
-/* Group Esmizzinghoy | Minimal, consistent dashboard theme */
 :root {
     --bg: #f6f7f5;
     --surface: #ffffff;
@@ -57,7 +56,6 @@ body {
     font-size: 11px;
 }
 
-/* Filters: one shared frame and evenly sized controls */
 .filters {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -148,7 +146,6 @@ body {
 .filter-dropdown .Select-option { padding: 8px 10px !important; font-size: 12px !important; }
 .filter-dropdown .Select-option.is-focused { background: var(--accent-light) !important; }
 
-/* KPI cards: identical dimensions, padding, and border treatment */
 .kpis {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -187,7 +184,6 @@ body {
     line-height: 1.15;
 }
 
-/* Charts: consistent card borders and full-width alignment for Total Profit */
 .charts {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
