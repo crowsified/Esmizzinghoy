@@ -8,8 +8,7 @@ Run:
     python Group_Esmizzinghoy_Dashboard.py
 
 IMPORTANT:
-    Keep Group_Esmizzinghoy_Dataset.csv in the same folder as this file.
-    Then open the local address shown in the terminal (usually http://127.0.0.1:8050/).
+    http://127.0.0.1:8050/.
 """
 
 from pathlib import Path
